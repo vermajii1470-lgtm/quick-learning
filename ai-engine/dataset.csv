@@ -1,0 +1,5 @@
+userId,courseId,score,timeSpent
+1,python_intro,95,10
+2,python_intro,80,12
+1,html_intro,70,15
+2,html_intro,60,20
